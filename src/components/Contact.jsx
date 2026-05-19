@@ -11,10 +11,10 @@ function Contact() {
       </p>
 
       <div className="contact-cards">
-        <a href="mailto:Siyahudeenameer@email.com" className="contact-card">
+        <a href="mailto:Siyahudeenameer@gmail.com" className="contact-card">
           <span className="contact-icon">✉️</span>
           <span className="contact-label">Email</span>
-          <span className="contact-value">Siyahudeenameer@email.com</span>
+          <span className="contact-value">Siyahudeenameer@gmail.com</span>
         </a>
         <a href="https://github.com/Ameer-maker823" target="_blank" rel="noreferrer" className="contact-card">
           <span className="contact-icon">🐙</span>
