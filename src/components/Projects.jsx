@@ -19,7 +19,7 @@ const projects = [
     title: 'KMC Events',
     description: 'Service-Oriented Architecture REST API for event management. Built with C# and ASP.NET with full CRUD operations.',
     tech: ['C#', 'ASP.NET', 'REST API'],
-    github: 'https://github.com/Ameer-maker823/kmc-events',
+    github: 'https://github.com/Ameer-maker823/KMCEvents',
     live: null,
   },
   {
