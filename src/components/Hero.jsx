@@ -1,4 +1,5 @@
 import './Hero.css'
+import profilePic from 'C:/Users/Ameer/Desktop/portfolio/src/assets/profile.png'
 
 function Hero() {
   return (
@@ -17,10 +18,10 @@ function Hero() {
         </div>
       </div>
       <div className="hero-badge">
-        <div className="badge-ring">
-          <span>AS</span>
-        </div>
-      </div>
+  <div className="badge-ring">
+    <img src={profilePic} alt="Ameer Siyahudeen" className="profile-img" />
+  </div>
+</div>
     </section>
   )
 }
